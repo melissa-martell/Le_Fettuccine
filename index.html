@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Fettuccine - Restaurante de pasta fresca italiana artesanal en Matanzas, Cuba. Especialidad en pasta fresca con opciones vegetarianas. Calificación 4.8 estrellas.">
+    <meta name="keywords" content="restaurante italiano, pasta fresca, Matanzas, Cuba, Le Fettuccine, pasta artesanal, cocina italiana">
+    <meta name="author" content="Le Fettuccine">
+    <title>Le Fettuccine - Auténtica Pasta Italiana en Matanzas, Cuba</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <i class="fas fa-utensils"></i>
+                    Le Fettuccine
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="#menu" class="nav-link">Menú</a></li>
+                    <li class="nav-item"><a href="#reviews" class="nav-link">Opiniones</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Galería</a></li>
+                    <li class="nav-item"><a href="#location" class="nav-link">Ubicación</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="hero-title" data-testid="hero-title">Le Fettuccine</h1>
+            <p class="hero-subtitle" data-testid="hero-subtitle">Auténtica Pasta Italiana Artesanal en el Corazón de Matanzas</p>
+            <div class="hero-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>4.8 (40+ opiniones)</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary" data-testid="view-menu-btn">Ver Menú</a>
+                <a href="https://wa.me/5354122553" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-testid="reserve-btn">
+                    <i class="fab fa-whatsapp"></i> Reservar Mesa
+                </a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-testid="about-title">Sobre Nosotros</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1610657478067-ecded1a39507?w=800&q=80" alt="Pasta fresca artesanal Le Fettuccine" loading="lazy">
+                    <div class="about-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Calidad Artesanal</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Pasta Fresca Italiana en Matanzas</h3>
+                    <p>En <strong>Le Fettuccine</strong>, nos dedicamos a crear auténtica pasta fresca italiana artesanal, elaborada con ingredientes de la más alta calidad y siguiendo las tradiciones culinarias italianas.</p>
+                    <p>Ubicados en el corazón de Matanzas, nuestro restaurante ofrece una experiencia gastronómica única donde cada plato es preparado con pasión y dedicado cuidado.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <h4>Opciones Vegetarianas</h4>
+                                <p>Variedad de platos para todos los gustos</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-book"></i>
+                            <div>
+                                <h4>Biblioteca Comunitaria</h4>
+                                <p>Espacio para intercambio de libros mientras disfrutas</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Hecho con Amor</h4>
+                                <p>Cada plato preparado con dedicación artesanal</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-testid="menu-title">Nuestro Menú</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Pasta fresca artesanal elaborada diariamente</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Cremas -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-bowl-rice"></i>
+                        Cremas
+                    </h3>
+                    <div class="menu-items">
+                        <div class="menu-item" data-testid="menu-item-aurora">
+                            <div class="item-header">
+                                <h4>Aurora</h4>
+                                <span class="price">$370 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-virginia">
+                            <div class="item-header">
+                                <h4>Virginia</h4>
+                                <span class="price">$400 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-queso">
+                            <div class="item-header">
+                                <h4>Queso</h4>
+                                <span class="price">$410 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-fettu">
+                            <div class="item-header">
+                                <h4>Fettu</h4>
+                                <span class="price">$440 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pastas -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-utensils"></i>
+                        Pastas
+                    </h3>
+                    <div class="menu-items">
+                        <div class="menu-item" data-testid="menu-item-tomate">
+                            <div class="item-header">
+                                <h4>Al Tomate</h4>
+                                <span class="price">$840 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-bolognese">
+                            <div class="item-header">
+                                <h4>Bolognese</h4>
+                                <span class="price">$940 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-carbonara">
+                            <div class="item-header">
+                                <h4>Carbonara</h4>
+                                <span class="price">$980 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-amatriciana">
+                            <div class="item-header">
+                                <h4>Amatriciana</h4>
+                                <span class="price">$940 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-puttanesca">
+                            <div class="item-header">
+                                <h4>Puttanesca</h4>
+                                <span class="price">$980 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-grecca">
+                            <div class="item-header">
+                                <h4>Grecca</h4>
+                                <span class="price">$940 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-aglio">
+                            <div class="item-header">
+                                <h4>Aglio e Olio</h4>
+                                <span class="price">$920 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-roquefort">
+                            <div class="item-header">
+                                <h4>Roquefort</h4>
+                                <span class="price">$980 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Especiales -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-star"></i>
+                        Especiales
+                    </h3>
+                    <div class="menu-items">
+                        <div class="menu-item featured" data-testid="menu-item-lasagne">
+                            <div class="item-header">
+                                <h4>Lasagne <i class="fas fa-crown"></i></h4>
+                                <span class="price">$1,250 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-cannelloni">
+                            <div class="item-header">
+                                <h4>Cannelloni</h4>
+                                <span class="price">$950 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-pizza">
+                            <div class="item-header">
+                                <h4>Pizza</h4>
+                                <span class="price">$550 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-cake"></i>
+                        Postres
+                    </h3>
+                    <div class="menu-items">
+                        <div class="menu-item" data-testid="menu-item-tarta">
+                            <div class="item-header">
+                                <h4>Tarta</h4>
+                                <span class="price">$450 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-testid="menu-item-flan">
+                            <div class="item-header">
+                                <h4>Flan</h4>
+                                <span class="price">$260 <span class="currency">CUP</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Agregados -->
+                <div class="menu-category extras">
+                    <h3 class="category-title">
+                        <i class="fas fa-plus-circle"></i>
+                        Agregados
+                    </h3>
+                    <div class="extras-list">
+                        <span class="extra-tag">Cebolla</span>
+                        <span class="extra-tag">Jamón</span>
+                        <span class="extra-tag">Maíz</span>
+                        <span class="extra-tag">Pimiento</span>
+                        <span class="extra-tag">Atún</span>
+                        <span class="extra-tag">Chorizo</span>
+                        <span class="extra-tag">Piña</span>
+                        <span class="extra-tag">Champiñón</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-testid="reviews-title">Lo Que Dicen Nuestros Clientes</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card" data-testid="review-1">
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"La mejor pasta fresca que he comido en mi vida. Si estas por los alrededores no dudes en parar allí a comer. Espectacular."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4>Ana González</h4>
+                            <span>Local</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card" data-testid="review-2">
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Muy rico, la pasta está perfectamente preparada y hay muchos platos aptos para vegetarianos. Fuimos tres veces en una semana!!!"</p>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4>Ju Gü</h4>
+                            <span>Visitante</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card" data-testid="review-3">
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Un restaurante muy bueno de comida italiana, sobre todo la atención que se brinda. Precios muy ascequibles para el público y comida muy bien elaborada."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4>Luis Felipe Dominguez</h4>
+                            <span>Visitante</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-testid="gallery-title">Galería</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Descubre nuestros deliciosos platos</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-testid="gallery-item-1">
+                    <img src="https://images.unsplash.com/photo-1621523439264-3ade1eca1109?w=600&q=80" alt="Rigatoni con vino tinto" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Pasta con Vino</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-testid="gallery-item-2">
+                    <img src="https://images.unsplash.com/photo-1698260358818-c45614c572ac?w=600&q=80" alt="Pasta fresca con ajo" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Aglio e Olio</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-testid="gallery-item-3">
+                    <img src="https://images.unsplash.com/photo-1610657478067-ecded1a39507?w=600&q=80" alt="Pasta italiana tradicional" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Pasta Tradicional</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-testid="gallery-item-4">
+                    <img src="https://images.pexels.com/photos/30343602/pexels-photo-30343602.jpeg?w=600&q=80" alt="Lasagne al horno" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Lasagne</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-testid="gallery-item-5">
+                    <img src="https://images.pexels.com/photos/15197931/pexels-photo-15197931.jpeg?w=600&q=80" alt="Pizza artesanal" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Pizza</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-testid="gallery-item-6">
+                    <img src="https://images.unsplash.com/photo-1641505396885-cba0e01a92f2?w=600&q=80" alt="Preparación de pizza" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Artesanía</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location section" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-testid="location-title">Ubicación</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Entre Matanzas y Magdalena<br>C. Milanés, Matanzas, Cuba</p>
+                            <p class="location-plus-code">Código Plus: 2CWG+J2 Matanzas</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lunes a Miércoles: Hasta las 8:30 p.m.</p>
+                            <p><strong>Jueves: Cerrado</strong></p>
+                            <p>Viernes a Domingo: Hasta las 8:30 p.m.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Síguenos en Instagram</h4>
+                            <p><a href="https://www.instagram.com/le_fettuccine._" target="_blank" rel="noopener noreferrer">@le_fettuccine._</a></p>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Le+Fettuccine/@23.0465697,-81.5752303,19.01z" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-testid="view-map-btn">
+                        <i class="fas fa-map"></i> Ver en Google Maps
+                    </a>
+                </div>
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238.35556688584!2d-81.57523030000001!3d23.046569699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d2fc1638d1bd2d%3A0xc2a7fb6cc2828c32!2sLe%20Fettuccine!5e0!3m2!1ses!2scu!4v1234567890" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa de ubicación de Le Fettuccine">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-testid="contact-title">Contacto & Reservas</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">¿Tienes alguna pregunta? Contáctanos</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Reserva tu mesa</h3>
+                    <p>Para reservaciones, contáctanos directamente por WhatsApp o teléfono. Estaremos encantados de atenderte.</p>
+                    <div class="contact-methods">
+                        <a href="https://wa.me/5354122553" class="contact-method whatsapp" target="_blank" rel="noopener noreferrer" data-testid="whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+53 5 4122553</p>
+                            </div>
+                        </a>
+                        <a href="tel:+5354122553" class="contact-method phone" data-testid="phone-btn">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+53 5 4122553</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Le Fettuccine</h3>
+                    <p>Auténtica pasta italiana artesanal en Matanzas, Cuba.</p>
+                    <div class="footer-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>4.8/5</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horario</h4>
+                    <ul>
+                        <li><i class="fas fa-clock"></i> Lunes - Miércoles: Hasta 8:30 PM</li>
+                        <li><i class="fas fa-times-circle"></i> Jueves: Cerrado</li>
+                        <li><i class="fas fa-clock"></i> Viernes - Domingo: Hasta 8:30 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> C. Milanés, Matanzas</li>
+                        <li><i class="fas fa-phone"></i> +53 5 4122553</li>
+                        <li><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/le_fettuccine._" target="_blank" rel="noopener noreferrer">@le_fettuccine._</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/le_fettuccine._" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-testid="instagram-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5354122553" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" data-testid="whatsapp-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.alamesacuba.com/es/matanzas/restaurant/le-fettuccine/" target="_blank" rel="noopener noreferrer" aria-label="A La Mesa Cuba" data-testid="alamesa-link">
+                            <i class="fas fa-globe"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Le Fettuccine. Todos los derechos reservados.</p>
+                <p>Diseñado con <i class="fas fa-heart"></i> por <a href="https://melissa-martell.github.io/melissa-portfolio/" style="text-decoration: underline;">Melissa Martell Cabrera</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Volver arriba" data-testid="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5354122553" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" data-testid="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
